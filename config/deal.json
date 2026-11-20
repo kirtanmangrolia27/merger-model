@@ -1,0 +1,19 @@
+{
+  "deal": "Illustrative: AcquirerCo buys TargetCo",
+  "acquirer": {"share_price": 80.0, "diluted_shares": 500.0, "net_income": [2000.0, 2150.0, 2300.0], "cash": 3000.0, "tax_rate": 0.25},
+  "target":   {"share_price": 40.0, "diluted_shares": 200.0, "net_income": [500.0, 540.0, 580.0], "net_debt": 1500.0,
+               "book_value_net_assets": 3000.0},
+  "offer_premium": 0.30,
+  "consideration": {"stock": 0.50, "cash_on_hand": 0.20, "new_debt": 0.30},
+  "interest_rate_new_debt": 0.070,
+  "interest_rate_on_cash": 0.040,
+  "refinance_target_debt": true,
+  "target_debt_rate": 0.065,
+  "transaction_fees": 120.0,
+  "financing_fees_pct_new_debt": 0.02,
+  "financing_fee_amort_years": 7,
+  "synergies_pretax": [100.0, 250.0, 350.0],
+  "integration_costs_pretax": [150.0, 75.0, 0.0],
+  "intangibles_pct_of_excess": 0.30,
+  "intangible_life_years": 10
+}
